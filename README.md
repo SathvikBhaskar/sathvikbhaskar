@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0d1117,300a24,58a6ff&height=300&section=header&text=Sathvik%20Bhaskar&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Cloud%20%7C%20Hardware%20%7C%20Cryptography&descAlignY=55&descAlign=50" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0d1117,300a24,58a6ff&height=300&section=header&text=Sathvik%20Bhaskar&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Backend%20Engineering%20%7C%20Java%20%7C%20C%2B%2B%20%7C%20Python&descAlignY=55&descAlign=50" width="100%" alt="Header" />
 
   <br />
 
@@ -27,7 +27,7 @@
 
 ## Professional Profile
 
-Electronics and Computer Engineering student focused on designing high-performance backend architectures, robust cloud infrastructure, and optimized hardware accelerators. Experienced in bridging the gap between low-level embedded systems and scalable serverless applications.
+Software developer focused on backend engineering in Java, C++, and Python. I build services end to end and care about the parts that fail under load: constraint scheduling, authentication and rate limiting, and low-level networking.
 
 ---
 
