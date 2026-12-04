@@ -1,90 +1,34 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0d1117,300a24,58a6ff&height=300&section=header&text=Sathvik%20Bhaskar&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Backend%20Engineering%20%7C%20Java%20%7C%20C%2B%2B%20%7C%20Python&descAlignY=55&descAlign=50" width="100%" alt="Header" />
+# Sathvik Bhaskar
 
-  <br />
+**Software developer focused on backend and full-stack engineering.**
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Building+practical+computing+systems;Architecting+scalable+cloud+infrastructure;Designing+cryptographic+hardware+accelerators;Developing+high-performance+backend+services" alt="Typing SVG" />
-  </a>
+I like problems where the algorithm and the interface both matter: deciding which work gets scheduled, keeping redirects fast, and making complex workflows easy to use. I practice data structures and algorithms in C++ and am building experience in applied machine learning.
 
-  <br />
+[Portfolio](https://sathvikbhaskar.github.io/sathvik-bhaskar-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sathvik-bhaskar/) · [LeetCode](https://leetcode.com/u/sathvikbhaskar/)
 
-  <a href="mailto:vodurisathvik@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/sathvik-bhaskar/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/SathvikBhaskar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://sathvikbhaskar.github.io/sathvik-bhaskar-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-</div>
+## Selected software projects
 
----
+### [OrbitMesh](https://github.com/SathvikBhaskar/OrbitMesh) · Full-stack scheduling research
 
-## Professional Profile
+A React dashboard and TypeScript API for scheduling synthetic satellite contact windows. A rule-based selector chooses between first-come, first-served and priority scheduling. The repository includes a timeline demo, a PostgreSQL integration check, and [archived results you can recalculate](https://github.com/SathvikBhaskar/OrbitMesh#recalculate-the-archived-experiment).
 
-Software developer focused on backend engineering in Java, C++, and Python. I build services end to end and care about the parts that fail under load: constraint scheduling, authentication and rate limiting, and low-level networking.
+**Stack:** React, TypeScript, Express, PostgreSQL.
 
----
+### [URL Shortener](https://github.com/SathvikBhaskar/URL-Shortener) · Backend performance
 
-## Technical Stack
+Uses Redis for warm redirects and batches click analytics through Kafka so redirects don’t wait on the broker. The [benchmark write-up](https://github.com/SathvikBhaskar/URL-Shortener/blob/main/docs/benchmark.md) reports **875 requests/s at 177 ms p95** for warm redirects in a local, single-replica test.
 
-<div align="center">
-<p>
-<a href="https://skillicons.dev">
- <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,react,tailwind,html,css,nodejs,express,mysql,postgres,mongodb,oracle,pytorch,tensorflow,sklearn,pandas,numpy&theme=dark" />
-</a>
-</p>
+**Stack:** Python, FastAPI, PostgreSQL, Redis, Kafka, k6.
 
-<!-- Cryptography & Specialized Tools -->
-<p>
-<img src="https://img.shields.io/badge/SHA--3-Standard-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Dilithium-Cryptography-purple?style=for-the-badge" />
-<img src="https://img.shields.io/badge/NTT-Optimizations-success?style=for-the-badge" />
-</p>
-</div>
+### [EasyPDF](https://github.com/SathvikBhaskar/PDF-converter) · Document tools
 
----
+A Flask web app for converting, merging, splitting, and rearranging PDFs. The page organizer turns page selection and ordering into a drag-and-drop workflow.
 
-## Featured Projects
+**Stack:** Python, Flask, JavaScript, PyMuPDF, Docker.
 
-### EasyPDF — Full-Stack PDF Processing Platform
-*A scalable web service offering 13+ secure PDF manipulation operations.*
-- **Backend Architecture**: Built with **Flask** to handle concurrent document processing.
-- **Core Engine**: Integrated PyMuPDF, pypdf, and Pillow for high-fidelity cross-platform conversions (e.g., DOCX-to-PDF).
-- **Security & Scale**: Implemented Google OAuth authentication and an SQLite-based rate-limiting system to ensure service stability.
-- **Deployment**: Fully containerized for web deployment.
-- **Links**: [Repository](https://github.com/SathvikBhaskar/PDF-converter)
+## Problem solving and applied ML
 
+- **Algorithms:** [C++ and SQL practice log](https://github.com/SathvikBhaskar/leetcode), including dynamic programming, graphs, and trees.
+- **Applied ML:** Experimenting with text classification and retrieval. My focus is on baselines, held-out evaluation, and documenting what actually improves.
 
----
-
-## Current Focus
-
-- Developing resilient, event-driven cloud architectures.
-- Implementing optimized post-quantum cryptographic algorithms at the RTL level.
-- Building high-throughput backend services and data processing pipelines.
-- Exploring hardware/software co-design for embedded systems.
-
----
-
-### 🐍 Contribution Activity
-
-<div align="center">
-<!-- Fixed: Using raw.githubusercontent.com for the image source -->
-<img src="https://raw.githubusercontent.com/SathvikBhaskar/sathvikbhaskar/output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%" />
-</div>
-
-
-
-
-
----
-
-<div align="center">
-<h3>🌌 "Exploring the depths of code and crypto" 🌌</h3>
-</div>
+**Additional research:** Implemented a 256-point Number Theoretic Transform in Verilog as part of Dilithium post-quantum cryptography research.
