@@ -14,6 +14,12 @@ A React dashboard and TypeScript API for scheduling synthetic satellite contact 
 
 **Stack:** React, TypeScript, Express, PostgreSQL.
 
+### [Ignis](https://github.com/SathvikBhaskar/DB) · C++ storage engine
+
+An embedded key-value store built around a write-ahead log and a log-structured merge tree. The [live engine tour](https://ignis-playground.onrender.com/#tour) shows how the real C++ engine writes data, compacts disk tables, and recovers a write after an abrupt exit.
+
+**Stack:** C++20, CMake.
+
 ### [URL Shortener](https://github.com/SathvikBhaskar/URL-Shortener) · Backend performance
 
 Uses Redis for warm redirects and batches click analytics through Kafka so redirects don’t wait on the broker. The [benchmark write-up](https://github.com/SathvikBhaskar/URL-Shortener/blob/main/docs/benchmark.md) reports **875 requests/s at 177 ms p95** for warm redirects in a local, single-replica test.
